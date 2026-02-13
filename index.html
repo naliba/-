@@ -1,0 +1,480 @@
+<!DOCTYPE html>
+<html lang="th">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>💕 Valentine's Day — My Melody Fortune 🎀</title>
+    <meta name="description" content="สุ่มดวงวันวาเลนไทน์กับ My Melody! ลองดวงความรักกันเถอะ 💕">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Kanit:wght@300;400;500;600;700&family=Quicksand:wght@400;500;600;700&family=Dancing+Script:wght@400;500;600;700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <!-- Floating particles container -->
+    <div id="particles"></div>
+
+    <!-- My Melody Ears Decoration (top) -->
+    <div class="melody-ears">
+        <div class="ear ear-left"></div>
+        <div class="ear ear-right"></div>
+    </div>
+
+    <!-- Background Music (plays on letter page) -->
+    <audio id="bgMusic" loop preload="auto">
+        <source src="map.mp3" type="audio/mpeg">
+    </audio>
+
+    <!-- =============================================
+         PAGE 1: WELCOME
+         ============================================= -->
+    <section class="page page-welcome active" id="page1">
+        <div class="page-inner">
+            <!-- Animated hearts background -->
+            <div class="hearts-bg">
+                <span class="float-heart" style="--i:0">💕</span>
+                <span class="float-heart" style="--i:1">💖</span>
+                <span class="float-heart" style="--i:2">🩷</span>
+                <span class="float-heart" style="--i:3">💗</span>
+                <span class="float-heart" style="--i:4">💕</span>
+                <span class="float-heart" style="--i:5">🌸</span>
+                <span class="float-heart" style="--i:6">💖</span>
+                <span class="float-heart" style="--i:7">✨</span>
+                <span class="float-heart" style="--i:8">🎀</span>
+                <span class="float-heart" style="--i:9">💗</span>
+                <span class="float-heart" style="--i:10">🫧</span>
+                <span class="float-heart" style="--i:11">🦋</span>
+                <span class="float-heart" style="--i:12">💕</span>
+                <span class="float-heart" style="--i:13">✨</span>
+                <span class="float-heart" style="--i:14">🩷</span>
+            </div>
+
+            <!-- Animated glowing rings -->
+            <div class="welcome-rings">
+                <div class="ring ring-1"></div>
+                <div class="ring ring-2"></div>
+                <div class="ring ring-3"></div>
+            </div>
+
+            <!-- Sparkle particles -->
+            <div class="sparkle-field">
+                <div class="sparkle" style="--sx:15%;--sy:20%;--sd:2s;--ss:0.3s"></div>
+                <div class="sparkle" style="--sx:80%;--sy:15%;--sd:2.5s;--ss:0.8s"></div>
+                <div class="sparkle" style="--sx:25%;--sy:75%;--sd:1.8s;--ss:1.2s"></div>
+                <div class="sparkle" style="--sx:70%;--sy:65%;--sd:2.2s;--ss:0.5s"></div>
+                <div class="sparkle" style="--sx:50%;--sy:10%;--sd:3s;--ss:1.5s"></div>
+                <div class="sparkle" style="--sx:10%;--sy:50%;--sd:2.8s;--ss:0.1s"></div>
+                <div class="sparkle" style="--sx:90%;--sy:45%;--sd:2s;--ss:1s"></div>
+                <div class="sparkle" style="--sx:40%;--sy:85%;--sd:2.6s;--ss:0.7s"></div>
+            </div>
+
+            <div class="welcome-content">
+                <!-- Top decorative shimmer line -->
+                <div class="welcome-shimmer-line"></div>
+
+                <!-- Animated date badge -->
+                <div class="welcome-date-badge">
+                    <span class="date-sparkle">✦</span>
+                    <span>14 February</span>
+                    <span class="date-sparkle">✦</span>
+                </div>
+
+                <div class="welcome-ribbon">🎀</div>
+
+                <!-- Glassmorphism card wrapper -->
+                <div class="welcome-glass-card">
+                    <div class="glass-glow"></div>
+                    <div class="welcome-emoji-row">
+                        <span class="emoji-float" style="--ed:0.3s">🌸</span>
+                        <span class="emoji-float" style="--ed:0.5s">💕</span>
+                        <span class="emoji-float" style="--ed:0.7s">🌸</span>
+                    </div>
+                    <h1 class="welcome-title">Happy Valentine's Day</h1>
+                    <div class="welcome-title-underline"></div>
+                    <p class="welcome-sub">naka teerak 💕</p>
+                </div>
+
+                <!-- Animated heart with orbiting mini hearts -->
+                <div class="welcome-heart-wrapper">
+                    <div class="welcome-heart-big">💖</div>
+                    <div class="orbit-heart orbit-1">💗</div>
+                    <div class="orbit-heart orbit-2">🩷</div>
+                    <div class="orbit-heart orbit-3">💕</div>
+                </div>
+
+                <p class="welcome-desc">
+                    วันนี้เป็นวันพิเศษของเรา<br>
+                    เตรียมตัวรับเซอร์ไพรส์นะ 🎁
+                </p>
+
+                <!-- Bottom decorative shimmer line -->
+                <div class="welcome-shimmer-line bottom"></div>
+
+                <button class="next-btn" onclick="goToPage(2)">
+                    <span>เปิดจดหมาย 💌</span>
+                    <div class="btn-sparkle"></div>
+                    <div class="btn-glow-ring"></div>
+                </button>
+
+                <!-- Decorative bottom emoji wave -->
+                <div class="welcome-bottom-wave">
+                    <span style="--wi:0">🌸</span>
+                    <span style="--wi:1">💗</span>
+                    <span style="--wi:2">🎀</span>
+                    <span style="--wi:3">💗</span>
+                    <span style="--wi:4">🌸</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- =============================================
+         PAGE 2: LOVE LETTER
+         ============================================= -->
+    <section class="page page-letter" id="page2">
+        <div class="page-inner">
+            <!-- Letter page sparkle bg -->
+            <div class="letter-sparkle-bg">
+                <div class="letter-sparkle" style="--lsx:8%;--lsy:12%;--lsd:2.5s;--lss:0s">✦</div>
+                <div class="letter-sparkle" style="--lsx:92%;--lsy:18%;--lsd:3s;--lss:0.5s">✧</div>
+                <div class="letter-sparkle" style="--lsx:15%;--lsy:75%;--lsd:2.8s;--lss:1s">✦</div>
+                <div class="letter-sparkle" style="--lsx:88%;--lsy:80%;--lsd:2.2s;--lss:1.5s">✧</div>
+                <div class="letter-sparkle" style="--lsx:50%;--lsy:8%;--lsd:3.2s;--lss:0.3s">✦</div>
+            </div>
+
+            <div class="letter-wrapper">
+                <!-- Envelope section (shown before kiss) -->
+                <div class="envelope-scene" id="envelopeScene">
+                    <!-- Floating mini hearts around envelope -->
+                    <div class="envelope-float-hearts">
+                        <span class="env-float-heart" style="--efx:-60px;--efy:-40px;--efd:3s;--efs:0s">💗</span>
+                        <span class="env-float-heart" style="--efx:70px;--efy:-30px;--efd:2.5s;--efs:0.5s">🩷</span>
+                        <span class="env-float-heart" style="--efx:-50px;--efy:50px;--efd:2.8s;--efs:1s">💕</span>
+                        <span class="env-float-heart" style="--efx:60px;--efy:40px;--efd:3.2s;--efs:1.5s">💗</span>
+                    </div>
+
+                    <!-- The cute envelope -->
+                    <div class="cute-envelope" id="cuteEnvelope">
+                        <!-- Envelope flap (triangle top) -->
+                        <div class="cute-env-flap" id="envFlap">
+                            <div class="env-flap-inner"></div>
+                        </div>
+                        <!-- Envelope body -->
+                        <div class="cute-env-body">
+                            <!-- My Melody bow on top -->
+                            <div class="env-melody-bow">🎀</div>
+                            <!-- Wax seal heart -->
+                            <div class="env-wax-seal">
+                                <span class="seal-heart">💖</span>
+                                <div class="seal-ring"></div>
+                            </div>
+                            <!-- Decorative pattern -->
+                            <div class="env-pattern">
+                                <span>✿</span><span>♡</span><span>✿</span><span>♡</span><span>✿</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Kiss prompt -->
+                    <div class="kiss-prompt" id="kissPrompt">
+                        <p class="kiss-text">จุ๊บซองจดหมายเพื่อเปิดอ่าน~ 💋</p>
+                        <button class="kiss-btn" id="kissBtn" onclick="kissToOpen()">
+                            <span class="kiss-emoji">💋</span>
+                            <span class="kiss-label">จุ้บ!</span>
+                            <div class="kiss-btn-glow"></div>
+                        </button>
+                        <p class="kiss-hint">กดปุ่มจุ๊บให้ดังๆนะ~</p>
+                    </div>
+                </div>
+
+                <!-- The actual letter (hidden initially) -->
+                <div class="letter-card" id="letterCard">
+                    <div class="letter-glow"></div>
+                    <div class="letter-header">
+                        <span>🎀</span>
+                        <h2>ถึงคนที่รักที่สุด</h2>
+                        <span>🎀</span>
+                    </div>
+                    <div class="letter-body" id="letterBody">
+                        <p class="letter-line" style="--delay:0.5s">เธอรู้ไหมว่า...</p>
+                        <p class="letter-line" style="--delay:1.2s">ตั้งแต่วันที่เราได้เจอกัน</p>
+                        <p class="letter-line" style="--delay:1.9s">ชีวิตเค้าเปลี่ยนไปมากเลยยย 🌸</p>
+                        <p class="letter-line" style="--delay:2.6s">ทุกวันที่มีเธออยู่ข้างๆ</p>
+                        <p class="letter-line" style="--delay:3.3s">
+                            มันเป็นวันที่ดีที่มากเลยยอยู่ไปด้วยกันอีกทุกเทศกาลเลยนะ 💕</p>
+                        <p class="letter-line" style="--delay:4.0s">
+                            ขอบคุณที่อยู่ด้วยกันนะเค้าสัญญาเลยจับมือกันครั้งนี้เค้าจะไม่มีวันปล่อยเธอไปอีกแล้ว</p>
+                        <p class="letter-line" style="--delay:4.7s">
+                            ขอบคุณที่รักเค้านะแล้วก็ขอโทษที่เคยทำให้เธอเสียใจจากนี้เราจะมีกันทุกวันเยยนะเกี่ยวก้อยเลย
+                        </p>
+                        <p class="letter-line" style="--delay:5.4s">
+                            เค้ารักเธอมากๆเลยขอบคุณที่ให้โอกาสเค้าได้กลับมารักเธออีก 💖</p>
+                        <p class="letter-line letter-sign" style="--delay:6.2s">
+                            ด้วยรักทั้งหมดของหัวใจ 🎀<br>
+                            <span class="signature">— จากคนที่รักเธอที่สุด</span>
+                        </p>
+                    </div>
+                    <div class="letter-footer">
+                        <div class="music-indicator" id="musicIndicator">
+                            <span class="music-note">🎵</span>
+                            <span class="music-text">กำลังเล่นเพลง...</span>
+                            <button class="music-toggle" id="musicToggle" onclick="toggleMusic()">
+                                <span id="musicIcon">🔊</span>
+                            </button>
+                        </div>
+                    </div>
+                    <button class="next-btn letter-next-btn" onclick="goToPage(3)">
+                        <span>ต่อไปเลย~ 💕</span>
+                        <div class="btn-sparkle"></div>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- =============================================
+         PAGE 3: DO YOU LOVE ME?
+         ============================================= -->
+    <section class="page page-love-ask" id="page3">
+        <div class="page-inner">
+            <div class="love-ask-container">
+                <!-- Cute GIF -->
+                <div class="love-ask-gif">
+                    <img src="https://media.tenor.com/t0k4GqOOKUsAAAAi/tkthao219-bubududu.gif" alt="cute bear"
+                        class="love-gif-img">
+                </div>
+
+                <!-- Question -->
+                <h2 class="love-ask-title">เธอรักเค้ามั้ยยย? 🥺💕</h2>
+                <p class="love-ask-sub">ตอบมาเลยน้าา~ อย่าโกหกนะ!</p>
+
+                <!-- Buttons -->
+                <div class="love-ask-buttons" id="loveAskButtons">
+                    <button class="love-btn love-yes-btn" id="loveYesBtn" onclick="onLoveYes()">
+                        💖 รักสิ!
+                    </button>
+                    <button class="love-btn love-no-btn" id="loveNoBtn" onmouseover="runAwayButton()"
+                        onclick="runAwayButton()">
+                        💔 ไม่รัก
+                    </button>
+                </div>
+
+                <!-- Success message (hidden by default) -->
+                <div class="love-success" id="loveSuccess" style="display:none;">
+                    <div class="love-success-emoji">🎉💖🎉</div>
+                    <h2 class="love-success-title">เย้ๆๆๆๆๆ!</h2>
+                    <p class="love-success-msg">เธอรักเค้าาาา เค้าก็รักเธอน้าาา! 💕🥰💕</p>
+                    <!-- รูปคู่ — เปลี่ยนชื่อไฟล์ตรงนี้ได้เลย -->
+                    <div class="love-success-photo">
+                        <img src="couple.jpg" alt="รูปของเรา" class="couple-photo">
+                        <div class="photo-frame-deco">💕</div>
+                    </div>
+                    <div class="love-success-gif">
+                        <img src="https://media.tenor.com/dHKbpml4gNkAAAAi/tkthao219-bubududu.gif" alt="happy bear"
+                            class="love-gif-img">
+                    </div>
+                    <button class="next-btn love-next-btn" onclick="goToPage(4)">
+                        <span>สุ่มดวงรักกัน 🎰</span>
+                        <div class="btn-sparkle"></div>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- =============================================
+         PAGE 4: GACHA
+         ============================================= -->
+    <section class="page page-gacha" id="page4">
+        <div class="page-inner">
+            <!-- Gacha page sparkle background -->
+            <div class="gacha-sparkle-bg">
+                <div class="gacha-sparkle-dot" style="--gx:10%;--gy:15%;--gd:3s;--gs:0s"></div>
+                <div class="gacha-sparkle-dot" style="--gx:85%;--gy:20%;--gd:2.5s;--gs:0.5s"></div>
+                <div class="gacha-sparkle-dot" style="--gx:20%;--gy:60%;--gd:2.8s;--gs:1s"></div>
+                <div class="gacha-sparkle-dot" style="--gx:75%;--gy:70%;--gd:3.2s;--gs:1.5s"></div>
+                <div class="gacha-sparkle-dot" style="--gx:50%;--gy:5%;--gd:2s;--gs:0.3s"></div>
+                <div class="gacha-sparkle-dot" style="--gx:90%;--gy:50%;--gd:2.7s;--gs:0.8s"></div>
+            </div>
+
+            <!-- Premium glassmorphism header -->
+            <div class="gacha-header">
+                <div class="gacha-header-badge">✦ โชคดีทุกรอบ ✦</div>
+                <h2 class="gacha-heading">🎰 ตู้กาชาสุ่มดวงรัก</h2>
+                <div class="gacha-heading-underline"></div>
+                <p class="gacha-sub-heading">หมุนที่จับเลยที่รัก 🎀</p>
+            </div>
+
+            <!-- Machine glow aura -->
+            <div class="machine-aura-wrapper">
+                <div class="machine-aura"></div>
+
+                <!-- Gacha Machine (Premium Kawaii Style) -->
+                <div class="gacha-machine" id="gachaMachine">
+                    <!-- My Melody ears -->
+                    <div class="machine-melody-ears">
+                        <div class="melody-ear left"></div>
+                        <div class="melody-ear right"></div>
+                    </div>
+                    <!-- Decorative heart on top -->
+                    <div class="machine-top-deco">💖</div>
+
+                    <!-- Top lid / cap -->
+                    <div class="machine-lid">
+                        <div class="lid-top">
+                            <div class="lid-star">✦</div>
+                        </div>
+                        <div class="lid-ring">
+                            <div class="lid-ribbon"></div>
+                        </div>
+                    </div>
+
+                    <!-- Round glass globe -->
+                    <div class="machine-globe">
+                        <div class="globe-shine"></div>
+                        <div class="globe-shine-2"></div>
+                        <div class="globe-shine-3"></div>
+                        <div class="capsules-container" id="capsulesContainer">
+                            <!-- Row 1 (top) -->
+                            <div class="ball" style="--x:35%;--y:28%;--size:30px;--color:#FFB6C1;--hue:350;"></div>
+                            <div class="ball" style="--x:55%;--y:25%;--size:28px;--color:#DDA0DD;--hue:300;"></div>
+                            <div class="ball" style="--x:45%;--y:18%;--size:26px;--color:#FFEEF8;--hue:330;"></div>
+                            <!-- Row 2 -->
+                            <div class="ball" style="--x:22%;--y:38%;--size:32px;--color:#FF69B4;--hue:330;"></div>
+                            <div class="ball" style="--x:42%;--y:40%;--size:30px;--color:#B8E6FF;--hue:200;"></div>
+                            <div class="ball" style="--x:62%;--y:36%;--size:31px;--color:#E8D5F5;--hue:270;"></div>
+                            <div class="ball" style="--x:78%;--y:40%;--size:28px;--color:#FFD700;--hue:45;"></div>
+                            <!-- Row 3 -->
+                            <div class="ball" style="--x:15%;--y:52%;--size:33px;--color:#DDA0DD;--hue:300;"></div>
+                            <div class="ball" style="--x:35%;--y:54%;--size:31px;--color:#FF69B4;--hue:330;"></div>
+                            <div class="ball" style="--x:52%;--y:50%;--size:34px;--color:#FFB6C1;--hue:350;"></div>
+                            <div class="ball" style="--x:70%;--y:53%;--size:30px;--color:#FFEEF8;--hue:330;"></div>
+                            <div class="ball" style="--x:85%;--y:55%;--size:28px;--color:#B8E6FF;--hue:200;"></div>
+                            <!-- Row 4 -->
+                            <div class="ball" style="--x:20%;--y:66%;--size:34px;--color:#FFE4E1;--hue:10;"></div>
+                            <div class="ball" style="--x:40%;--y:68%;--size:32px;--color:#DDA0DD;--hue:300;"></div>
+                            <div class="ball" style="--x:58%;--y:65%;--size:35px;--color:#FF69B4;--hue:330;"></div>
+                            <div class="ball" style="--x:76%;--y:68%;--size:30px;--color:#E8D5F5;--hue:270;"></div>
+                            <!-- Row 5 (bottom) -->
+                            <div class="ball" style="--x:28%;--y:80%;--size:33px;--color:#FFEEF8;--hue:330;"></div>
+                            <div class="ball" style="--x:48%;--y:82%;--size:34px;--color:#FFB6C1;--hue:350;"></div>
+                            <div class="ball" style="--x:66%;--y:79%;--size:31px;--color:#DDA0DD;--hue:300;"></div>
+                            <div class="ball" style="--x:50%;--y:92%;--size:28px;--color:#FFD700;--hue:45;"></div>
+                        </div>
+                    </div>
+
+                    <!-- Globe-to-body connector -->
+                    <div class="machine-connector"></div>
+
+                    <!-- Pink body -->
+                    <div class="machine-body">
+                        <div class="body-trim top-trim"></div>
+                        <!-- Turn knob (coin slot circle) -->
+                        <button class="coin-knob-btn" id="pullBtn" onclick="pullGacha()" title="หมุนเลย!">
+                            <div class="coin-knob" id="crankKnob">
+                                <div class="knob-heart">♥</div>
+                                <div class="coin-slot"></div>
+                            </div>
+                        </button>
+                        <div class="machine-label">🎀 LOVE GACHA 🎀</div>
+                        <div class="body-trim bottom-trim"></div>
+                    </div>
+
+                    <!-- Dispenser opening -->
+                    <div class="machine-foot">
+                        <div class="dispenser-arch">
+                            <div class="dispensed-ball" id="dispensedBall" style="display:none;"></div>
+                        </div>
+                    </div>
+
+                    <!-- Machine standing legs -->
+                    <div class="machine-legs">
+                        <div class="leg left-leg"></div>
+                        <div class="leg right-leg"></div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Pull count with premium badge -->
+            <div class="pull-count-wrapper">
+                <div class="pull-count" id="pullCount">
+                    ✨ สุ่มไปแล้ว: <span id="count">0</span> ครั้ง ✨
+                </div>
+            </div>
+
+            <!-- History Section -->
+            <div class="history-section" id="historySection" style="display:none;">
+                <div class="history-header">
+                    <div class="history-line"></div>
+                    <h3 class="history-title">🎀 ประวัติการสุ่ม</h3>
+                    <div class="history-line"></div>
+                </div>
+                <div class="history-cards" id="historyCards"></div>
+            </div>
+
+            <!-- Footer -->
+            <footer class="footer">
+                <div class="footer-shimmer"></div>
+                <div class="footer-decoration">
+                    <span style="--fi:0">🌸</span>
+                    <span style="--fi:1">💕</span>
+                    <span style="--fi:2">🎀</span>
+                    <span style="--fi:3">💕</span>
+                    <span style="--fi:4">🌸</span>
+                </div>
+                <p class="footer-msg">Happy Valentine's Day 💕</p>
+                <p class="footer-sub">My Melody จะปกป้องความรักของเราเสมอนะ 🎀</p>
+            </footer>
+        </div>
+    </section>
+
+    <!-- Result Modal Overlay -->
+    <div class="modal-overlay" id="modalOverlay">
+        <div class="modal" id="resultModal">
+            <div class="modal-glow-border"></div>
+            <button class="modal-close" onclick="closeModal()">✕</button>
+
+            <!-- Floating sparkles in modal -->
+            <div class="modal-sparkles">
+                <span class="modal-sparkle" style="--ms-x:15%;--ms-y:10%;--ms-d:2.5s">✦</span>
+                <span class="modal-sparkle" style="--ms-x:80%;--ms-y:15%;--ms-d:3s">✧</span>
+                <span class="modal-sparkle" style="--ms-x:10%;--ms-y:80%;--ms-d:2s">✦</span>
+                <span class="modal-sparkle" style="--ms-x:85%;--ms-y:75%;--ms-d:2.8s">✧</span>
+            </div>
+
+            <div class="result-card" id="resultCard">
+                <div class="card-inner" id="cardInner">
+                    <div class="card-front">
+                        <div class="card-front-glow"></div>
+                        <div class="card-pattern">
+                            <span class="card-pattern-emoji" style="--cp:0">🎀</span>
+                            <span class="card-pattern-emoji" style="--cp:1">💕</span>
+                            <span class="card-pattern-emoji" style="--cp:2">🌸</span>
+                        </div>
+                        <p class="card-front-title">My Melody Fortune</p>
+                        <div class="card-front-subtitle">✦ แตะเพื่อเปิดดวง ✦</div>
+                        <div class="card-front-shimmer"></div>
+                    </div>
+                    <div class="card-back" id="cardBack">
+                        <div class="card-back-glow"></div>
+                        <div class="card-luck-type" id="luckType"></div>
+                        <div class="card-emoji" id="resultEmoji"></div>
+                        <div class="card-message" id="resultMessage"></div>
+                        <div class="card-sub" id="resultSub"></div>
+                        <div class="card-back-deco">🌸</div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="confetti-container" id="confetti"></div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
